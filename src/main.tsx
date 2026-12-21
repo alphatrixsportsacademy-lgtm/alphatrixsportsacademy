@@ -1,3 +1,4 @@
+
 import React from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
@@ -9,6 +10,8 @@ import ResidentialProgram from "./pages/ResidentialProgram";
 import CoachAcademy from "./pages/CoachAcademy";
 import VirtualTraining from "./pages/VirtualTraining";
 import CorporateProgram from "./pages/CorporateProgram";
+
+import WhatsAppButton from "./components/WhatsAppButton";
 
 import "./index.css";
 
@@ -48,6 +51,9 @@ createRoot(document.getElementById("root")!).render(
           element={<CorporateProgram />}
         />
       </Routes>
+
+      <WhatsAppButton />
+
     </BrowserRouter>
   </React.StrictMode>
 );
