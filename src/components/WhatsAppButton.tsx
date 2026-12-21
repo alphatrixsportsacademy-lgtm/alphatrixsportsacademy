@@ -14,7 +14,7 @@ const WhatsAppButton = () => {
       className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-16 h-16 rounded-full bg-black border-2 border-lime-400 shadow-lg hover:scale-110 transition-transform duration-300"
     >
       <img
-        src="/logo.png"
+        src="/whatsapp logo.png"
         alt="Alphatrix Sports Academy"
         className="w-12 h-12 object-contain"
       />
