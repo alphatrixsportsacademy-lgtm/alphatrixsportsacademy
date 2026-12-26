@@ -5,7 +5,7 @@ import { Reveal, SectionHeading, SectionPad } from "./shared";
 const CARDS = [
   {
     num: "01",
-    image: "/1.png",
+    image: "/children_sports.heic",
     alt: "Children participating in sports training",
     title: "For Children",
     href: "/programs/children",
