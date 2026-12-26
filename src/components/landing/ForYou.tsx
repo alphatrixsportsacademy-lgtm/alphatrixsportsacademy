@@ -21,7 +21,7 @@ const CARDS = [
   },
 
   {
-    num: "04",
+    num: "03",
     image: "/coach.png",
     alt: "Coach training in a sports facility",
     title: "ACA Campus",
@@ -29,7 +29,7 @@ const CARDS = [
     cta: "Explore ACA",
   },
   {
-    num: "05",
+    num: "04",
     image: "/virtual.png",
     alt: "Children participating in guided movement training",
     title: "Virtual Training",
@@ -37,8 +37,8 @@ const CARDS = [
     cta: "Explore Virtual",
   },
   {
-    num: "06",
-    image: "/corporates.png",
+    num: "05",
+    image: "/corporates.jpg",
     alt: "Corporate fitness session",
     title: "For Corporates",
     href: "/programs/corporates",
